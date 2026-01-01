@@ -1,0 +1,12 @@
+.companies-container{
+    justify-content: space-around;
+    gap: 2.5rem;
+}
+.companies-container>img{
+    width: 9rem;
+}
+@media only screen and (min-width: 900px){
+    .companies-container{
+        justify-content: space-between;
+    }
+}

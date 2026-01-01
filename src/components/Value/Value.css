@@ -1,0 +1,90 @@
+.value-container{
+    gap: 2rem;
+}
+
+/* css of .value-left-image */
+.value-left-image{
+    max-width: 20rem;
+}
+.value-left-image>img{
+    border: 8px solid rgb(232 232 232 / 93%);
+    border-radius: 15rem 15rem 0 0;
+}
+
+/* css of value-right */
+.value-right{
+    max-width: 400px;
+}
+.value-right-text .secondaryText{
+    margin: 10px 0;
+}
+
+/* css of accordion */
+.accordion{
+    margin-top: 2rem;
+    border: none;
+}
+.accordion__button:before{
+    display: none;
+}
+.accordionItem{
+    background: white;
+    border: .8px solid rgba(128, 128, 128, .143);
+    border-radius: 8px;
+    overflow: hidden;
+    margin-bottom: 20px;
+    cursor: pointer;
+}
+.accordionItem.expanded{
+    box-shadow: var(--shadow);
+    border-radius: 6px;
+}
+.accordion-button{
+    background: white;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1rem;
+    gap: 0.5rem;
+
+}
+.accordion-button>h3{
+    font-size: 0.9rem;
+}
+.accordion .icon{
+    padding: 10px;
+    background: #eeeeff;
+    border-radius: 5px;
+    color: var(--blue);
+}
+
+/* media query of value */
+@media only screen and (min-width: 600px){
+    .value-left-image{
+        max-width: 25rem;
+    }
+    .value-right{
+        max-width: 500px;
+    }
+    .accordion-button>h3{
+        font-size: 1.1rem;
+    }
+    .accordion-button{
+        gap: 1rem;
+    }
+}
+@media only screen and (min-width: 1050px){
+    .value-left-image{
+        max-width: 30rem;
+    }
+    .value-right{
+        max-width: 600px;
+    }
+}
+@media only screen and (min-width: 1200px){
+    .value-container{
+        flex-direction: row;
+        justify-content: space-between;
+    }
+    
+}

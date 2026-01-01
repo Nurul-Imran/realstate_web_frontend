@@ -1,0 +1,16 @@
+.App{
+    position: relative;
+    overflow-x: clip;
+}
+.headerAndHero{
+    background: var(--black);
+}
+.white-gradient{
+    position: absolute;
+    width: 20rem;
+    height: 20rem;
+    top: 0;
+    left: 0;
+    background-color: #ffffff85;
+    filter: blur(100px);
+}

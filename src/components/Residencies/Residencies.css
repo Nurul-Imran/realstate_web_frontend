@@ -1,0 +1,91 @@
+.swiper {
+    overflow: visible; 
+}
+
+.residencies-container {
+    position: relative;
+    overflow-x: hidden;
+}
+
+.sliders-button {
+    display: flex;
+    gap: 1rem;
+}
+
+.sliders-button > button {
+    background: white;
+    color: blue;
+    font-size: 1.2rem;
+    padding: 0.2rem 0.8rem;
+    display: flex;
+    align-items: center;
+    border: none;
+    cursor: pointer;
+}
+
+.sliders-button > :nth-child(1) {
+    background: #eef;
+}
+
+.sliders-button > :nth-child(2) {
+    box-shadow: 0 0 5px 1px #00000040;
+}
+
+.r-card {
+    width: max-content;
+    gap: 0.6rem;
+    padding: 1rem;
+    border-radius: 10px;
+    margin: auto;
+    transition: all 0.3s ease-in-out;
+}
+
+.r-card:hover {
+    scale: 1.025;
+    cursor: pointer;
+    background: linear-gradient(180deg, rgba(255, 255, 255, 0) 0%, rgba(136, 160, 255, 0.46) 217.91%);
+    box-shadow: 0 72px 49px -51px #88a0ff38;
+}
+
+.r-card-img > img {
+    width: 100%;
+    max-width: 15rem;
+}
+
+.r-card-content > .card-price {
+    font-size: 1.2rem;
+    font-weight: 600;
+    color: #8c8b8b;
+}
+
+.r-card-content > .card-name {
+    margin: 8px 0;
+    font-size: 1.5rem;
+}
+
+.r-card-content > .card-detail {
+    font-size: 0.7rem;
+    width: 15rem;
+}
+
+@media only screen and (max-width: 600px) {
+    .residencies-top-content {
+        width: max-content;
+        margin: auto;
+    }
+    .residencies-cards {
+        margin-top: 1rem;
+    }
+    .sliders-button {
+        margin-top: 15px;
+        justify-content: center;
+    }
+}
+@media only screen and (min-width: 600px){
+    .sliders-button {
+        position: absolute;
+        top: -4rem; 
+        right: 0;
+        z-index: 10;
+    }
+}

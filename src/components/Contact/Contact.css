@@ -1,0 +1,84 @@
+.contact-container{
+    flex-wrap: wrap;
+    gap: 2rem;
+}
+.contact-left{
+    max-width: 600px;
+}
+.contact-right-image{
+    max-width: 20rem;
+    height: 22rem;
+}
+.contact-right-image img{
+    border-radius: 15rem 15rem 0 0;
+    width: 100%;
+    height: 100%;
+    object-fit: fill;
+}
+.contact-left-upper{
+    gap: .5rem;
+    margin-bottom: 2rem;
+}
+.contact-left-lower{
+    gap: 1rem;
+}
+.contact-box-row{
+    gap: 1rem;
+}
+.contact-box{
+    width: 16rem;
+    border: .8px solid rgba(128, 128, 128, .143);
+    border-radius: 5px;
+    padding: 1rem;
+    gap: 1rem;
+    transition: all 0.3s ease-in-out;
+}
+.contact-box:hover{
+    scale: 1.075;
+    box-shadow: var(--shadow);
+}
+.contact-box-icon{
+    margin-right: 1.5rem;
+    color: var(--blue);
+    padding: 10px;
+    border-radius: 4px;
+    background: #eeeeff;
+}
+.contact-box-info .primaryText{
+    font-size: 1rem;
+}
+.contact-box button{
+    width: 100%;
+    background: var(--lightBlue);
+    color: var(--blue);
+    font-size: .9rem;
+    font-weight: 600;
+    transition: all 0.3s ease-in-out;
+}
+.contact-box button:hover{
+    background: var(--blue);
+    color: white;
+    transform: scale(0.9);
+}
+@media only screen and (min-width: 600px){
+    .contact-box-row{
+        flex-direction: row;
+    }
+}
+@media only screen and (min-width: 900px){
+    .contact-right-image{
+        max-width: 25rem;
+        height: 28rem;
+    }
+
+}
+@media only screen and (min-width: 1200px){
+    .contact-container{
+        flex-wrap: nowrap;
+        justify-content: space-between;
+    }
+    .contact-right-image{
+        max-width: 30rem;
+        height: 35rem;
+    }
+}
